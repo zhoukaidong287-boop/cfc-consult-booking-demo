@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>预约后台管理</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell admin-shell">
+    <header class="compact-header admin-header">
+      <a class="back-link" href="index.html">返回首页</a>
+      <h1>预约后台管理</h1>
+      <p>查看预约记录，处理确认、完成与取消状态</p>
+    </header>
+
+    <section id="dashboard" class="dashboard-grid" aria-label="预约数据看板"></section>
+
+    <section class="filter-panel" aria-label="状态筛选">
+      <button class="filter-button active" type="button" data-status="全部">全部</button>
+      <button class="filter-button" type="button" data-status="待确认">待确认</button>
+      <button class="filter-button" type="button" data-status="已确认">已确认</button>
+      <button class="filter-button" type="button" data-status="已完成">已完成</button>
+      <button class="filter-button" type="button" data-status="已取消">已取消</button>
+    </section>
+
+    <section id="appointmentList" class="appointment-list" aria-label="预约列表"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
